@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+sales/
+venv/
+.env/
+
+# Database
+*.db
+
+# Mac system files
+.DS_Store
+
+# Reports optional
+# *.csv
